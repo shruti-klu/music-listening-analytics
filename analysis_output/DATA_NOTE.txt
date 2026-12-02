@@ -1,0 +1,1 @@
+Both included input files contain synthetic practice data. Replace the external reference with a teacher-approved source before making real-world comparisons.
